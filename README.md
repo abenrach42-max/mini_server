@@ -16,3 +16,12 @@ pour cela on va voir etape par etape comment ca fonctionne
 
 4. Il faut utiliser la fonction listen() qui permet de mettre un à placer un socket réseau en mode passif (écoute) afin qu'il puisse recevoir des demandes de connexion 
    entrantes de la part de clients (un peu comme dans une liste d'attente).
+
+5. Utiliser la requete accept pour accepter une connexion client, elle permet à un serveur d'accepter une connexion entrante initiée par un client et renvoie
+   un nouvelle fd (fd_client)
+
+
+
+
+
+source : IONOS, RFC 1459, RFC 2810, RFC 2811, RFC 2812, RFC 2813, RFC 7194 (la plus interessante), man et docs, gemini
